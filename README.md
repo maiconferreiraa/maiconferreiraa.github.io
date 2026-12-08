@@ -2,7 +2,7 @@
 
 **Analista de Testes Sênior (VMI Security) · Engenheiro de Controle e Automação · Fundador da [Home Automation Technology (HAT)](https://www.homeautotech.com.br/)** — Lagoa Santa/MG
 
-Na VMI Security, além de testar o software dos equipamentos de inspeção por raio-X, dou suporte à **Engenharia, à Produção e à Assistência Técnica**: quando surge uma falha no equipamento que as equipes não conseguem sanar, sou chamado para investigar e resolver.
+Na VMI Security, além de testar o software dos equipamentos de inspeção por raio-X, apoio a **Engenharia, a Produção e a Assistência Técnica** na investigação e solução de falhas nos equipamentos, trabalhando junto com as equipes.
 
 Na HAT, desenvolvo automação residencial e predial, segurança eletrônica com IA e sistemas web/SaaS sob medida para pequenas empresas. Cuido do projeto inteiro: levantamento com o cliente, hardware, software, nuvem, pagamentos e suporte.
 
