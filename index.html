@@ -1,148 +1,523 @@
 <!DOCTYPE html>
+<!--
+  AVISO DE PROVENIÊNCIA — Gerado no ambiente da Prime Holding.
+  Modelo: Claude Opus 5.5 (claude-opus-5-5, Claude Code)
+  Solicitante: registrado em PROVENIENCIA.md
+  Este aviso é obrigatório e não deve ser removido.
+-->
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Maicon Ferreira — Portfólio</title>
-<meta name="description" content="Engenheiro de Controle e Automação. Automação residencial, segurança com IA e sistemas SaaS sob medida.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#04060c">
+<title>Maicon Ferreira — Engenharia, Automação e Software</title>
+<meta name="description" content="Engenheiro de Controle e Automação e fundador da Home Automation Technology. Automação residencial, segurança com IA e sistemas SaaS sob medida.">
 <meta property="og:title" content="Maicon Ferreira — Portfólio">
 <meta property="og:description" content="Automação residencial, segurança com IA e sistemas SaaS sob medida.">
-<meta property="og:image" content="img/fala-orca/home-1280.jpg">
+<meta property="og:image" content="https://maiconferreiraa.github.io/img/fala-orca/home-1280.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%2322d3ee'/><stop offset='1' stop-color='%238b5cf6'/></linearGradient></defs><rect width='64' height='64' rx='16' fill='%2304060c'/><text x='32' y='42' font-family='Arial' font-weight='700' font-size='26' text-anchor='middle' fill='url(%23g)'>MF</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0b1020;--card:#131a2e;--line:#232c47;--txt:#e7ebf5;--mut:#9aa5c0;--acc:#e63946;--acc2:#4cc9f0}
+:root{--fundo:#04060c;--txt:#e9eefb;--suave:#7f8cab;--ciano:#22d3ee;--verde:#10e39a;--violeta:#8b5cf6;--ambar:#fbbf24;--verm:#ff4d6d;
+  --vidro:rgba(13,19,35,.62);--linha:rgba(148,170,220,.14);--r:22px;--mono:"JetBrains Mono",ui-monospace,monospace;--ease:cubic-bezier(.2,.8,.2,1)}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--txt);line-height:1.55}
-a{color:var(--acc2)}
-.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-header{padding:72px 0 40px;border-bottom:1px solid var(--line);background:radial-gradient(900px 400px at 85% -10%,rgba(230,57,70,.18),transparent),radial-gradient(700px 400px at 0% 0%,rgba(76,201,240,.12),transparent)}
-h1{font-size:clamp(2rem,5vw,3.2rem);margin:0 0 8px;letter-spacing:-.02em}
-.role{color:var(--acc2);font-weight:600;margin:0 0 18px}
-.lead{max-width:720px;color:var(--mut);font-size:1.08rem}
-.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
-.btn{display:inline-block;padding:10px 16px;border-radius:10px;border:1px solid var(--line);color:var(--txt);text-decoration:none;font-weight:600}
-.btn.p{background:var(--acc);border-color:var(--acc)}
-.stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:26px}
-.tag{font-size:.78rem;padding:4px 10px;border-radius:999px;background:#1a2340;color:var(--mut);border:1px solid var(--line)}
-nav.f{display:flex;gap:8px;flex-wrap:wrap;margin:34px 0 18px}
-nav.f button{background:var(--card);color:var(--mut);border:1px solid var(--line);padding:8px 14px;border-radius:999px;cursor:pointer;font:inherit}
-nav.f button.on{color:#fff;border-color:var(--acc);background:rgba(230,57,70,.15)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;padding-bottom:60px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
-.shots{display:flex;gap:4px;overflow-x:auto;scroll-snap-type:x mandatory;background:#0e1427;aspect-ratio:16/10}
-.shots img{height:100%;width:auto;max-width:none;scroll-snap-align:start;cursor:zoom-in}
-.shots.one img{width:100%;object-fit:cover}
-.noimg{aspect-ratio:16/10;display:grid;place-items:center;font-size:3.2rem;background:linear-gradient(135deg,#17203b,#0e1427)}
-.body{padding:16px 18px 18px;flex:1;display:flex;flex-direction:column}
-.cat{font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;color:var(--acc)}
-h3{margin:4px 0 8px;font-size:1.15rem}
-.body p{margin:0 0 10px;color:var(--mut);font-size:.95rem}
-.body ul{margin:0 0 12px;padding-left:18px;color:var(--mut);font-size:.9rem}
-.body .stack{margin-top:auto}
-.lnk{font-size:.9rem;margin-bottom:10px}
-footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mut);font-size:.9rem}
-#zoom{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;place-items:center;z-index:9;cursor:zoom-out}
-#zoom img{max-width:94vw;max-height:92vh;border-radius:8px}
-.note{font-size:.85rem;color:var(--mut);border-left:3px solid var(--acc);padding-left:10px;margin-top:20px}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--fundo);color:var(--txt);font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.55;overflow-x:hidden;
+  padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+a{color:var(--ciano);text-decoration:none}
+button{font:inherit;cursor:pointer}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.rotulo{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--suave);font-weight:600}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+
+/* ===== fundo vivo ===== */
+.ceu{position:fixed;inset:0;z-index:-3;background:
+  radial-gradient(60vmax 60vmax at 12% -10%,rgba(34,211,238,.16),transparent 60%),
+  radial-gradient(55vmax 55vmax at 110% 20%,rgba(139,92,246,.14),transparent 60%),
+  radial-gradient(60vmax 50vmax at 50% 120%,rgba(16,227,154,.10),transparent 60%);
+  animation:respira 18s ease-in-out infinite alternate}
+@keyframes respira{to{filter:hue-rotate(25deg) brightness(1.15);transform:scale(1.06)}}
+.grade-fundo{position:fixed;inset:-50% -50% 0;z-index:-2;transform:perspective(600px) rotateX(62deg) translateY(-8%);
+  background-image:linear-gradient(rgba(34,211,238,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(34,211,238,.10) 1px,transparent 1px);
+  background-size:56px 56px;animation:avanca 6s linear infinite;
+  -webkit-mask-image:linear-gradient(to top,#000 0%,transparent 55%);mask-image:linear-gradient(to top,#000 0%,transparent 55%);opacity:.55}
+@keyframes avanca{to{background-position:0 56px}}
+#particulas{position:fixed;inset:0;z-index:-1;pointer-events:none}
+
+/* ===== vidro ===== */
+.vidro{position:relative;background:var(--vidro);border:1px solid var(--linha);border-radius:var(--r);
+  backdrop-filter:blur(18px) saturate(140%);-webkit-backdrop-filter:blur(18px) saturate(140%);
+  box-shadow:0 1px 0 rgba(255,255,255,.05) inset,0 30px 60px -30px rgba(0,0,0,.7)}
+.vidro::before{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1px;pointer-events:none;
+  background:linear-gradient(135deg,rgba(34,211,238,.45),transparent 30%,transparent 70%,rgba(139,92,246,.35));
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.55}
+
+/* ===== topo ===== */
+.topo{position:sticky;top:0;z-index:20;padding:12px 0;transition:background .3s}
+.topo.solido{background:rgba(4,6,12,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--linha)}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.marca{display:flex;align-items:center;gap:10px;color:var(--txt);font-weight:700;letter-spacing:.02em}
+.marca b{display:grid;place-items:center;width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,var(--ciano),var(--violeta));color:#04060c;font-size:14px}
+.menu{display:flex;gap:4px}
+.menu a{color:var(--suave);padding:10px 12px;border-radius:10px;font-size:14px;min-height:44px;display:flex;align-items:center}
+.menu a:hover{color:var(--txt);background:rgba(255,255,255,.04)}
+.aovivo{display:inline-flex;align-items:center;gap:8px;font-size:11px;letter-spacing:.22em;font-weight:700;color:var(--verde)}
+.aovivo i{width:8px;height:8px;border-radius:50%;background:var(--verde);animation:ping 1.8s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(16,227,154,.7)}80%,100%{box-shadow:0 0 0 12px rgba(16,227,154,0)}}
+
+/* ===== herói ===== */
+.heroi{padding:48px 0 30px;display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center}
+.heroi h1{font-size:clamp(2.4rem,6.4vw,4.6rem);line-height:1.02;margin:14px 0 14px;letter-spacing:-.03em}
+.heroi h1 span{background:linear-gradient(90deg,var(--ciano),var(--violeta) 55%,var(--verde));-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% 100%;animation:degrade 8s linear infinite}
+@keyframes degrade{to{background-position:200% 0}}
+.digita{font-family:var(--mono);color:var(--ciano);font-size:clamp(1rem,2.4vw,1.2rem);min-height:1.6em}
+.digita::after{content:"▍";margin-left:2px;animation:pisca 1s steps(2) infinite;color:var(--violeta)}
+@keyframes pisca{50%{opacity:0}}
+.heroi p.lead{color:var(--suave);font-size:1.08rem;max-width:600px;margin:14px 0 24px}
+.acoes{display:flex;gap:10px;flex-wrap:wrap}
+.bt{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:14px;font-weight:600;border:1px solid var(--linha);color:var(--txt);background:rgba(255,255,255,.03);transition:transform .2s var(--ease),border-color .2s}
+.bt:hover{transform:translateY(-2px);border-color:rgba(34,211,238,.5)}
+.bt.p{background:linear-gradient(135deg,#0ea5c6,#7c3aed);border:0;color:#fff}
+.bt.p::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);transform:translateX(-120%);animation:brilho 3.6s ease-in-out infinite}
+@keyframes brilho{60%,100%{transform:translateX(120%)}}
+.bt svg{width:18px;height:18px}
+
+.palco{position:relative;display:grid;place-items:center;padding:24px 0 70px}
+.orbe{position:relative;width:min(340px,78vw);aspect-ratio:1}
+.orbe svg.anel{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.orbe .g1{transform-origin:150px 150px;animation:gira 30s linear infinite}
+.orbe .g2{transform-origin:150px 150px;animation:gira 14s linear infinite reverse}
+.orbe .nucleo{transform-origin:150px 150px;animation:bate 1.6s ease-in-out infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+@keyframes bate{0%,100%{transform:scale(1)}12%{transform:scale(1.04)}24%{transform:scale(.99)}36%{transform:scale(1.025)}}
+.radar{position:absolute;inset:9%;border-radius:50%;background:conic-gradient(from 0deg,transparent,rgba(16,227,154,.22) 12%,transparent 13%);animation:gira 4.2s linear infinite;
+  -webkit-mask:radial-gradient(circle,#000 66%,transparent 67%);mask:radial-gradient(circle,#000 66%,transparent 67%)}
+.foto{position:absolute;inset:24%;border-radius:50%;overflow:hidden;border:2px solid rgba(34,211,238,.55);box-shadow:0 0 40px rgba(34,211,238,.35),0 0 0 6px rgba(4,6,12,.6)}
+.foto img{width:100%;height:100%;object-fit:cover;display:block}
+.satelite{position:absolute;inset:0;animation:gira 22s linear infinite}
+.satelite span{position:absolute;display:grid;place-items:center;width:46px;height:46px;border-radius:14px;font-size:20px;
+  background:rgba(13,19,35,.8);border:1px solid var(--linha);backdrop-filter:blur(8px);animation:gira 22s linear infinite reverse;box-shadow:0 0 22px -6px var(--c)}
+.selo{position:absolute;left:50%;bottom:8px;transform:translateX(-50%);white-space:nowrap;padding:8px 14px;border-radius:999px;font-size:12px}
+.ecg{position:absolute;right:0;bottom:44px;left:0;height:62px;opacity:.8;pointer-events:none;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent);mask-image:linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent)}
+.ecg svg{width:200%;height:100%;animation:corre 3.2s linear infinite}
+@keyframes corre{to{transform:translateX(-50%)}}
+
+/* ===== números ===== */
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:10px 0 70px}
+.kpi{padding:20px}
+.kpi .n{font-family:var(--mono);font-size:clamp(1.8rem,4vw,2.6rem);font-weight:700;line-height:1.1;margin-top:6px;background:linear-gradient(90deg,var(--txt),var(--ciano));-webkit-background-clip:text;background-clip:text;color:transparent}
+.kpi small{color:var(--suave);display:block;margin-top:4px;font-size:13px}
+
+/* ===== seções ===== */
+section.bloco{margin:0 0 90px;scroll-margin-top:80px}
+.cab{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.cab h2{font-size:clamp(1.7rem,4vw,2.5rem);margin:6px 0 0;letter-spacing:-.02em}
+.revela{opacity:0;transform:translateY(24px);filter:blur(6px);transition:opacity .9s var(--ease),transform .9s var(--ease),filter .9s var(--ease)}
+.revela.vis{opacity:1;transform:none;filter:none}
+
+/* pilares */
+.pilares{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.pilar{padding:22px;transition:transform .3s var(--ease)}
+.pilar:hover{transform:translateY(-4px)}
+.pilar .ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font-size:22px;margin-bottom:14px;background:rgba(255,255,255,.04);border:1px solid var(--linha);box-shadow:0 0 26px -8px var(--c)}
+.pilar h3{margin:0 0 6px;font-size:1.1rem}
+.pilar p{margin:0;color:var(--suave);font-size:.94rem}
+
+/* ao vivo */
+.vivo{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.feed{padding:20px;min-height:340px;overflow:hidden}
+.feed ol{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.feed li{display:flex;gap:12px;align-items:center;padding:11px 12px;border-radius:14px;border:1px solid var(--linha);background:rgba(255,255,255,.02);animation:entra .6s var(--ease)}
+.feed li.novo{animation:entra .6s var(--ease),acende 2.4s ease-out}
+@keyframes entra{from{opacity:0;transform:translateY(-14px)}}
+@keyframes acende{0%{background:rgba(16,227,154,.22);box-shadow:0 0 30px rgba(16,227,154,.3)}100%{background:rgba(255,255,255,.02)}}
+.feed li .e{font-size:20px;width:36px;text-align:center}
+.feed li b{display:block;font-weight:600;font-size:.95rem}
+.feed li small{color:var(--suave);font-size:12px}
+.feed li .t{margin-left:auto;font-size:12px;color:var(--suave)}
+.painel{padding:20px;display:flex;flex-direction:column;gap:16px}
+.meds{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.med{text-align:center}
+.med svg{width:100%;max-width:120px}
+.med .v{font-family:var(--mono);font-weight:700;font-size:20px;margin-top:-58px;height:58px}
+.med small{display:block;color:var(--suave);font-size:12px;margin-top:4px}
+.barras{display:flex;align-items:end;gap:4px;height:130px}
+.barras i{flex:1;border-radius:4px 4px 1px 1px;background:linear-gradient(to top,rgba(16,227,154,.35),var(--verde));transform-origin:bottom;animation:sobe .9s var(--ease) both}
+@keyframes sobe{from{transform:scaleY(0)}}
+.aviso{font-size:12px;color:var(--suave);margin-top:10px}
+
+/* projetos */
+.filtros{display:flex;gap:8px;flex-wrap:wrap}
+.filtros button{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--linha);background:rgba(13,19,35,.6);color:var(--suave)}
+.filtros button.on{color:#fff;border-color:rgba(34,211,238,.6);background:rgba(34,211,238,.12);box-shadow:0 0 22px -8px var(--ciano)}
+.grade{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{overflow:hidden;display:flex;flex-direction:column;cursor:pointer;transition:transform .35s var(--ease),box-shadow .35s;transform-style:preserve-3d}
+.card:hover{box-shadow:0 30px 60px -24px rgba(34,211,238,.35)}
+.capa{position:relative;aspect-ratio:16/10;overflow:hidden;background:linear-gradient(135deg,#0b1328,#130f2a);border-radius:var(--r) var(--r) 0 0}
+.capa img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .8s var(--ease)}
+.card:hover .capa img{transform:scale(1.06)}
+.capa .emoji{position:absolute;inset:0;display:grid;place-items:center;font-size:56px;filter:drop-shadow(0 0 24px var(--c))}
+.capa .emoji::before{content:"";position:absolute;width:140px;height:140px;border-radius:50%;border:1px dashed rgba(148,170,220,.25);animation:gira 18s linear infinite}
+.capa .qt{position:absolute;right:10px;bottom:10px;font-size:11px;padding:4px 9px;border-radius:999px;background:rgba(4,6,12,.75);color:var(--txt)}
+.card .corpo{padding:18px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{margin:0;font-size:1.12rem}
+.card p{margin:0;color:var(--suave);font-size:.93rem}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.tag{font-family:var(--mono);font-size:11px;padding:4px 9px;border-radius:8px;background:rgba(139,92,246,.10);border:1px solid rgba(139,92,246,.25);color:#c4b5fd}
+.cat{color:var(--c);font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:700}
+
+/* modal */
+.modal{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:16px;background:rgba(2,4,9,.78);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);opacity:0;pointer-events:none;transition:opacity .3s}
+.modal.aberto{opacity:1;pointer-events:auto}
+.caixa{width:min(1000px,100%);max-height:calc(100dvh - 32px);overflow-y:auto;overflow-x:hidden;transform:translateY(20px) scale(.98);transition:transform .4s var(--ease)}
+.modal.aberto .caixa{transform:none}
+.carrossel{position:relative;background:#050912;border-radius:var(--r) var(--r) 0 0;overflow:hidden}
+.trilho{display:flex;width:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.trilho::-webkit-scrollbar{display:none}
+.trilho img{flex:0 0 100%;width:100%;max-height:62vh;object-fit:contain;scroll-snap-align:center;background:#050912}
+.seta{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:1px solid var(--linha);background:rgba(4,6,12,.7);color:var(--txt);font-size:20px}
+.seta.e{left:10px}.seta.d{right:10px}
+.pontos{position:absolute;bottom:10px;left:0;right:0;display:flex;justify-content:center;gap:6px}
+.pontos i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.3);transition:.3s}
+.pontos i.on{background:var(--ciano);width:20px;border-radius:4px}
+.det{padding:22px 24px 26px}
+.det h3{font-size:1.6rem;margin:6px 0 10px}
+.det p{color:var(--suave);margin:0 0 12px}
+.det ul{margin:0 0 14px;padding-left:20px;color:var(--txt)}
+.det li{margin:4px 0}
+.fechar{position:absolute;top:12px;right:12px;z-index:2;width:44px;height:44px;border-radius:50%;border:1px solid var(--linha);background:rgba(4,6,12,.75);color:var(--txt);font-size:20px}
+
+/* stack */
+.stack{display:flex;flex-wrap:wrap;gap:10px}
+.stack span{font-family:var(--mono);font-size:13px;padding:10px 14px;border-radius:12px;border:1px solid var(--linha);background:rgba(13,19,35,.6);transition:.3s}
+.stack span:hover{border-color:var(--ciano);box-shadow:0 0 20px -6px var(--ciano);color:var(--ciano)}
+
+/* contato */
+.contato{padding:34px;text-align:center;overflow:hidden}
+.contato h2{font-size:clamp(1.7rem,4.4vw,2.6rem);margin:8px 0 10px}
+.contato p{color:var(--suave);max-width:560px;margin:0 auto 22px}
+.contato .acoes{justify-content:center}
+footer{color:var(--suave);font-size:13px;text-align:center;padding:10px 0 40px}
+
+/* ===== celular ===== */
+@media (max-width:900px){
+  .heroi{grid-template-columns:1fr;text-align:center;padding-top:20px}
+  .heroi .acoes{justify-content:center}.heroi p.lead{margin-inline:auto}
+  .palco{order:-1;padding-bottom:60px}
+  .pilares{grid-template-columns:1fr 1fr}
+  .grade{grid-template-columns:1fr 1fr}
+  .vivo{grid-template-columns:1fr}
+  .kpis{grid-template-columns:1fr 1fr}
+}
+@media (max-width:600px){
+  .menu{display:none}
+  .orbe{width:min(280px,76vw)}
+  .satelite span{width:40px;height:40px;font-size:17px}
+  .pilares,.grade{grid-template-columns:1fr}
+  .kpi{padding:16px}
+  .det{padding:18px}
+  .contato{padding:26px 18px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .revela{opacity:1;transform:none;filter:none}
+}
 </style>
 </head>
 <body>
-<header>
+<div class="ceu"></div><div class="grade-fundo"></div><canvas id="particulas"></canvas>
+
+<header class="topo" id="topo">
  <div class="wrap">
-  <h1>Maicon Ferreira</h1>
-  <p class="role">Engenheiro de Controle e Automação · Fundador da Home Automation Technology</p>
-  <p class="lead">Desenvolvo automação residencial e predial, segurança eletrônica com inteligência artificial e sistemas web/SaaS sob medida para pequenas empresas. Cuido do projeto inteiro: levantamento com o cliente, hardware, software, nuvem, pagamentos e suporte.</p>
-  <div class="btns">
-   <a class="btn p" href="https://www.homeautotech.com.br/" target="_blank" rel="noopener">Home Automation Technology</a>
-   <a class="btn" href="https://github.com/maiconferreiraa" target="_blank" rel="noopener">GitHub</a>
-   <a class="btn" id="li" href="#" target="_blank" rel="noopener" hidden>LinkedIn</a>
-  </div>
-  <div class="stack">
-   <span class="tag">Python</span><span class="tag">JavaScript / TypeScript</span><span class="tag">React</span><span class="tag">Flutter</span><span class="tag">Node.js</span><span class="tag">Flask</span><span class="tag">Cloudflare</span><span class="tag">Firebase</span><span class="tag">Docker</span><span class="tag">Home Assistant</span><span class="tag">Zigbee · Matter · MQTT</span><span class="tag">YOLO / Visão computacional</span><span class="tag">APIs WhatsApp · Instagram · Telegram</span><span class="tag">Pagamentos (Pix, Mercado Pago)</span>
-  </div>
-  <p class="note">Vitrine dos projetos: telas, fotos e resultados. O código-fonte é proprietário e não está publicado.</p>
+  <a class="marca" href="#"><b>MF</b> Maicon Ferreira</a>
+  <nav class="menu">
+   <a href="#faco">O que faço</a><a href="#vivo">Ao vivo</a><a href="#projetos">Projetos</a><a href="#contato">Contato</a>
+  </nav>
+  <span class="aovivo"><i></i>DISPONÍVEL</span>
  </div>
 </header>
+
 <main class="wrap">
- <nav class="f" id="f"></nav>
- <section class="grid" id="g"></section>
+ <section class="heroi">
+  <div>
+   <span class="rotulo">Engenheiro de Controle e Automação · Fundador da HAT</span>
+   <h1>Eu faço a casa, o portão e o negócio <span>funcionarem sozinhos.</span></h1>
+   <div class="digita" id="digita"></div>
+   <p class="lead">Automação residencial, segurança com inteligência artificial e sistemas sob medida para pequenas empresas. Do levantamento com o cliente ao hardware, software, nuvem, pagamentos e suporte: o projeto inteiro numa mão só.</p>
+   <div class="acoes">
+    <a class="bt p" href="#projetos">Ver projetos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a class="bt" href="https://www.homeautotech.com.br/" target="_blank" rel="noopener">Home Automation Technology</a>
+   </div>
+  </div>
+  <div class="palco">
+   <div class="orbe" id="orbe"></div>
+   <div class="ecg" id="ecg"></div>
+   <div class="selo vidro mono"><span style="color:var(--verde)">●</span> ao vivo há <b id="uptime">—</b></div>
+  </div>
+ </section>
+
+ <div class="kpis">
+  <div class="kpi vidro revela"><span class="rotulo">Projetos</span><div class="n" data-conta="10" id="nproj">0</div><small>nesta vitrine</small></div>
+  <div class="kpi vidro revela"><span class="rotulo">Produtos próprios</span><div class="n" data-conta="5">0</div><small>SaaS e plataformas</small></div>
+  <div class="kpi vidro revela"><span class="rotulo">Tecnologias</span><div class="n" data-conta="20" data-suf="+">0</div><small>do relé à nuvem</small></div>
+  <div class="kpi vidro revela"><span class="rotulo">Frentes</span><div class="n" data-conta="4">0</div><small>automação, segurança, SaaS e robôs</small></div>
+ </div>
+
+ <section class="bloco" id="faco">
+  <div class="cab revela"><div><span class="rotulo">O que eu faço</span><h2>Quatro frentes, um mesmo cuidado.</h2></div></div>
+  <div class="pilares">
+   <div class="pilar vidro revela" style="--c:var(--ciano)"><div class="ic">🏠</div><h3>Automação residencial</h3><p>Cenas de iluminação, cortinas, clima, sensores, Zigbee e Matter, com app próprio da marca HAT.</p></div>
+   <div class="pilar vidro revela" style="--c:var(--verde)"><div class="ic">🛡️</div><h3>Segurança com IA</h3><p>Câmeras que reconhecem entregas e capacetes, monitoramento central de CFTV e portaria pelo WhatsApp.</p></div>
+   <div class="pilar vidro revela" style="--c:var(--violeta)"><div class="ic">💼</div><h3>Sistemas SaaS</h3><p>Agenda, assinaturas, propostas por voz e gestão de clínicas, com Pix e cobrança automática.</p></div>
+   <div class="pilar vidro revela" style="--c:var(--ambar)"><div class="ic">🤖</div><h3>Robôs de atendimento</h3><p>Atendimento automático no Instagram e no WhatsApp, trabalhando 24 horas por dia.</p></div>
+  </div>
+ </section>
+
+ <section class="bloco" id="vivo">
+  <div class="cab revela"><div><span class="rotulo">Como meus sistemas trabalham</span><h2>Um dia comum, em tempo real.</h2></div><span class="aovivo"><i></i>AO VIVO</span></div>
+  <div class="vivo">
+   <div class="feed vidro revela"><span class="rotulo">Linha do tempo</span><ol id="feed"></ol></div>
+   <div class="painel vidro revela">
+    <span class="rotulo">Central de Segurança · saúde dos equipamentos</span>
+    <div class="meds" id="meds"></div>
+    <div><span class="rotulo">Disponibilidade · últimos 30 dias</span><div class="barras" id="barras"></div></div>
+    <p class="aviso">Demonstração com dados fictícios, que mostra o tipo de evento que os sistemas tratam no dia a dia. Nenhum dado de cliente é exibido.</p>
+   </div>
+  </div>
+ </section>
+
+ <section class="bloco" id="projetos">
+  <div class="cab revela"><div><span class="rotulo">Portfólio</span><h2>Projetos que estão no mundo real.</h2></div><div class="filtros" id="filtros"></div></div>
+  <div class="grade" id="grade"></div>
+  <p class="aviso revela" style="margin-top:16px">Vitrine com telas, fotos e resultados. O código-fonte dos sistemas é proprietário e não está publicado.</p>
+ </section>
+
+ <section class="bloco">
+  <div class="cab revela"><div><span class="rotulo">Caixa de ferramentas</span><h2>Do relé à nuvem.</h2></div></div>
+  <div class="stack revela" id="stack"></div>
+ </section>
+
+ <section class="bloco" id="contato">
+  <div class="contato vidro revela">
+   <span class="aovivo"><i></i>ACEITANDO NOVOS PROJETOS</span>
+   <h2>Tem um processo que devia rodar sozinho?</h2>
+   <p>Me conte o problema. Eu desenho a solução, coloco para funcionar e continuo cuidando dela.</p>
+   <div class="acoes">
+    <a class="bt p" href="https://www.homeautotech.com.br/" target="_blank" rel="noopener">Falar com a HAT</a>
+    <a class="bt" id="li" href="#" target="_blank" rel="noopener" hidden>LinkedIn</a>
+    <a class="bt" href="https://github.com/maiconferreiraa" target="_blank" rel="noopener">GitHub</a>
+   </div>
+  </div>
+ </section>
 </main>
-<footer><div class="wrap">© Maicon Ferreira · Lagoa Santa/MG · <a href="https://github.com/maiconferreiraa/maiconferreiraa.github.io">versão em texto (README)</a></div></footer>
-<div id="zoom"><img alt=""></div>
+<footer>© <span id="ano"></span> Maicon Ferreira · Lagoa Santa, MG · <a href="https://github.com/maiconferreiraa/maiconferreiraa.github.io#readme">versão em texto</a></footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+ <div class="caixa vidro" id="caixa"></div>
+</div>
+
 <script>
-const LINKEDIN = ""; // preencher com a URL do perfil
+const LINKEDIN = ""; // colocar a URL do perfil do LinkedIn aqui
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const CORES = {"Automação e segurança":"var(--verde)","SaaS e gestão":"var(--violeta)","Robôs e marketing":"var(--ambar)"};
+
 const P = [
- {c:"Automação e segurança",t:"Sentinel — portaria de condomínio",e:"🚧",
-  d:"Controle de entrada e saída de veículos de um condomínio pelo WhatsApp e por painel web, rodando num PC local na portaria.",
-  l:["Acessos com validade (visitantes por 24 h)","Acionamento por relés de rede, com reconexão automática","Registro de eventos, acesso remoto e instalação automatizada","Auditoria de CFTV com laudos de câmeras e gravadores"],
-  s:["Python","Docker","Relés IP","WhatsApp"]},
- {c:"Automação e segurança",t:"Central de Segurança HAT",e:"🛡️",
-  d:"Painel único para monitorar várias casas de clientes: CFTV câmera por câmera, HDs, automação e saúde dos equipamentos.",
-  l:["Agente local lê gravadores Intelbras/Hikvision e Home Assistant","Senhas dos equipamentos nunca saem da casa do cliente","Histórico de estabilidade, eventos e relatórios","Simulador com modo “caos” para testes"],
-  s:["Cloudflare Pages + D1","Node.js","JavaScript"]},
- {c:"Automação e segurança",t:"HAT Home — central de automação",i:["casa-inteligente/consumo.jpg"],
-  d:"Central de automação num mini PC na casa do cliente, com app próprio (PWA) com a marca HAT. Vendida com mensalidade ou vitalícia.",
-  l:["Cômodos, cenas, avisos e consumo de energia","Cliente adiciona aparelhos Wi-Fi, Zigbee e Matter sozinho","Licença, backup e sinal de vida de cada central"],
-  s:["Python","Home Assistant","Docker","Zigbee2MQTT","Matter","PWA"]},
- {c:"Automação e segurança",t:"Câmera com IA — detecção de entregas",i:["camera-ia/treino.jpg"],
-  d:"Visão computacional em câmeras de segurança: detecta pessoa, moto, carro, entregas e uso de capacete, com alerta imediato no Telegram.",
-  l:["YOLO11 nano rodando em CPU simples","Modelo próprio treinado para capacete","Leitura RTSP contínua sem atraso de alerta"],
-  s:["Python","YOLO11","OpenCV","Telegram"]},
- {c:"Automação e segurança",t:"Fechadura inteligente via Telegram",e:"🔐",
-  d:"Bot que libera a abertura remota da porta dentro de janelas de data e hora, acionando um controlador de acesso Intelbras pela rede local.",
-  s:["Python","Telegram","Intelbras"]},
- {c:"Automação e segurança",t:"Projetos de automação residencial",i:["homeautotech/hero-sala.jpg","homeautotech/projeto-adega.jpg","homeautotech/projeto-cozinha.jpg","homeautotech/projeto-alerta-tablet.jpg"],
-  d:"Iluminação por cenas, cortinas, sensores, alertas em tablet e ambientes integrados. Site institucional e dashboards Home Assistant personalizados.",
-  u:"https://www.homeautotech.com.br/",s:["Home Assistant","Iluminação","Sensores","Site"]},
- {c:"SaaS e gestão",t:"Fala Orça — proposta por voz",i:["fala-orca/home-1280.jpg","fala-orca/criar-1280.jpg","fala-orca/p-1280.jpg","fala-orca/aprovado.jpg"],
+ {c:"SaaS e gestão",t:"Fala Orça",sub:"Proposta comercial por voz",i:["fala-orca/home-1280.jpg","fala-orca/criar-1280.jpg","fala-orca/p-1280.jpg","fala-orca/aprovado.jpg"],
   d:"SaaS para prestadores de serviço: o profissional fala o serviço, a IA monta a proposta e o cliente aprova pelo link e paga o sinal no Pix.",
-  l:["Equipe, catálogo, clientes, relatórios, recibo/contrato/OS","Assinaturas com Mercado Pago","Verificação por WhatsApp e notificações push","Testes automatizados de ponta a ponta"],
+  l:["Equipe, catálogo, clientes, relatórios, recibo, contrato e OS","Assinaturas com Mercado Pago","Verificação por WhatsApp e notificações push","Testes automatizados de ponta a ponta e de acessibilidade"],
   u:"https://fala-orca.pages.dev",s:["Cloudflare","D1 + KV","IA","Mercado Pago"]},
- {c:"SaaS e gestão",t:"Agenda e assinaturas para barbearia",i:["barbearia/owner-dashboard.jpg","barbearia/owner-agenda.jpg","barbearia/owner-plans.jpg","barbearia/client-agendar.jpg","barbearia/client-planos.jpg","barbearia/owner-subscriptions.jpg"],
+ {c:"Automação e segurança",t:"Sentinel",sub:"Portaria de condomínio",e:"🚧",
+  d:"Controle de entrada e saída de veículos de um condomínio pelo WhatsApp e por painel web, rodando num PC local na portaria.",
+  l:["Acessos com validade (ex.: visitante por 24 h)","Acionamento por relés de rede, com reconexão automática","Registro de eventos, acesso remoto e instalação automatizada","Auditoria de CFTV com laudos de câmeras e gravadores"],
+  s:["Python","Docker","Relés IP","WhatsApp"]},
+ {c:"SaaS e gestão",t:"Barbearia",sub:"Agenda, planos e cobrança recorrente",i:["barbearia/owner-dashboard.jpg","barbearia/owner-agenda.jpg","barbearia/owner-plans.jpg","barbearia/client-agendar.jpg","barbearia/client-planos.jpg","barbearia/owner-subscriptions.jpg"],
   d:"App instalável com agenda online, planos mensais e cobrança recorrente, sincronizado em tempo real.",
-  l:["Mensalidade por Pix/cartão com confirmação automática","Régua de cobrança diária","Push no celular e WhatsApp","Infraestrutura com custo zero"],
-  s:["React","TypeScript","Tailwind","Firebase","Cloudflare Workers"]},
- {c:"SaaS e gestão",t:"Sistema para clínica de psicologia",i:["psicologia/agenda.jpg","psicologia/financeiro.jpg"],
+  l:["Mensalidade por Pix ou cartão com confirmação automática","Régua de cobrança diária","Push no celular e WhatsApp","Infraestrutura com custo zero"],
+  s:["React","TypeScript","Tailwind","Firebase","Workers"]},
+ {c:"Automação e segurança",t:"Câmera com IA",sub:"Detecção de entregas e capacete",i:["camera-ia/treino.jpg"],
+  d:"Visão computacional em câmeras de segurança: detecta pessoa, moto, carro, entregas e uso de capacete, com alerta imediato no Telegram.",
+  l:["YOLO11 nano rodando em CPU simples","Modelo próprio treinado para capacete","Leitura RTSP contínua, sem atraso no alerta"],
+  s:["Python","YOLO11","OpenCV","Telegram"]},
+ {c:"Automação e segurança",t:"Central de Segurança HAT",sub:"Monitoramento de vários clientes",e:"🛡️",
+  d:"Painel único para monitorar várias casas: CFTV câmera por câmera, HDs, automação e saúde dos equipamentos.",
+  l:["Agente local lê gravadores Intelbras/Hikvision e Home Assistant","Senhas dos equipamentos nunca saem da casa do cliente","Histórico de estabilidade, eventos e relatórios","Simulador com modo “caos” para testes"],
+  s:["Cloudflare D1","Node.js","JavaScript"]},
+ {c:"Automação e segurança",t:"HAT Home",sub:"Central de automação com marca própria",i:["casa-inteligente/consumo.jpg"],
+  d:"Central de automação num mini PC na casa do cliente, com app próprio (PWA) da HAT. Vendida com mensalidade ou vitalícia.",
+  l:["Cômodos, cenas, avisos e consumo de energia","Cliente adiciona aparelhos Wi-Fi, Zigbee e Matter sozinho","Licença, backup e sinal de vida de cada central"],
+  s:["Python","Home Assistant","Docker","Zigbee","Matter"]},
+ {c:"SaaS e gestão",t:"Clínica de psicologia",sub:"Prontuário, agenda e financeiro",i:["psicologia/agenda.jpg","psicologia/financeiro.jpg"],
   d:"Agenda, pacientes, prontuário e evolução, documentos, anexos e financeiro com relatório para o contador. Versão desktop com instalador Windows.",
   l:["Lembretes automáticos e resumo diário","Planilhas no Google Drive","Nomes de pacientes borrados nas imagens"],
   s:["Python","Flask","SQLite","Windows"]},
- {c:"SaaS e gestão",t:"Ajudante Integrador",i:["ajudante-integrador/capa.jpg"],
-  d:"SaaS para integradores de automação: memorial descritivo, roteiro técnico, lista de compras e orçamento em PDF com a marca do integrador.",
-  s:["Python","Flask","Cloudflare","PDF"]},
- {c:"Robôs e marketing",t:"Respostas automáticas no Instagram",i:["insta-respostas/03_inicio.jpg","insta-respostas/05_lista_crop.jpg","insta-respostas/07_historico.jpg"],
+ {c:"Robôs e marketing",t:"Respostas no Instagram",sub:"Direct automático por palavra-chave",i:["insta-respostas/03_inicio.jpg","insta-respostas/05_lista_crop.jpg","insta-respostas/07_historico.jpg"],
   d:"Comentou a palavra-chave, recebe o link no Direct. Boas-vindas a novos seguidores e histórico. Versão em nuvem e versão instalável vendida na Kiwify.",
-  s:["Node.js","API do Instagram","Cloudflare D1","SQLite"]},
- {c:"Robôs e marketing",t:"Robôs de ofertas para afiliados",i:["afiliados/cena.jpg","afiliados/achado.jpg"],
-  d:"Monta posts de produtos do Mercado Livre e Shopee com marca d'água e resumo por IA, agenda envios e encaminha para grupos de WhatsApp.",
-  s:["Node.js","WhatsApp","IA (Gemini)"]},
- {c:"Outros",t:"Curso de violino online",i:["violino/partes.jpg","violino/postura.jpg"],
-  d:"Curso em três níveis com e-books, página de vendas, chamada online dos alunos e carteirinha gerada automaticamente.",
-  s:["HTML/JS","Cloudflare","Kiwify"]},
- {c:"Outros",t:"Apps para comunidade e pequenos negócios",e:"🧩",
-  d:"Pequenos sistemas sob medida:",
-  l:["Cartão de ponto com relatórios CSV/PDF","Catálogo de louvores para o culto","Contagem e chamada de membros","Sistema para empresa de limpeza","Orçamentos e ordens de serviço","App Flutter de casa inteligente"],
-  s:["Firebase","Flask","Flutter"]},
- {c:"Outros",t:"Design e projetos maker",i:["uniforme/uniforme.jpg","viveiro/montado.jpg"],
-  d:"Uniforme da HAT com modelos gerados por script e arquivos para gráfica; projeto 3D de viveiro com lista de materiais.",
-  s:["Python","Design","3D"]}
+  s:["Node.js","API do Instagram","D1","SQLite"]},
+ {c:"Automação e segurança",t:"Automação residencial",sub:"Projetos HAT em casas de clientes",i:["homeautotech/hero-sala.jpg","homeautotech/projeto-adega.jpg","homeautotech/projeto-cozinha.jpg","homeautotech/projeto-alerta-tablet.jpg","homeautotech/sala-tablet.jpg"],
+  d:"Iluminação por cenas, cortinas, sensores, alertas em tablet e ambientes integrados. Site institucional e dashboards personalizados no Home Assistant.",
+  u:"https://www.homeautotech.com.br/",s:["Home Assistant","Iluminação","Sensores"]},
+ {c:"SaaS e gestão",t:"Ajudante Integrador",sub:"Do levantamento ao orçamento",i:["ajudante-integrador/capa.jpg"],
+  d:"SaaS para integradores de automação: memorial descritivo, roteiro técnico, lista de compras e orçamento em PDF com a marca do integrador.",
+  s:["Python","Flask","Cloudflare","PDF"]}
 ];
-const g=document.getElementById("g"),f=document.getElementById("f"),z=document.getElementById("zoom");
-const cats=["Todos",...new Set(P.map(p=>p.c))];let cur="Todos";
-const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-function draw(){
- f.innerHTML=cats.map(c=>`<button class="${c===cur?"on":""}">${c}</button>`).join("");
- [...f.children].forEach((b,i)=>b.onclick=()=>{cur=cats[i];draw()});
- g.innerHTML=P.filter(p=>cur==="Todos"||p.c===cur).map(p=>`<article class="card">
-  ${p.i?`<div class="shots ${p.i.length===1?"one":""}">${p.i.map(s=>`<img loading="lazy" src="img/${s}" alt="${esc(p.t)}">`).join("")}</div>`:`<div class="noimg">${p.e}</div>`}
-  <div class="body"><span class="cat">${p.c}</span><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p>
-  ${p.l?`<ul>${p.l.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}
-  ${p.u?`<div class="lnk"><a href="${p.u}" target="_blank" rel="noopener">${p.u.replace(/^https?:\/\//,"")} ↗</a></div>`:""}
-  <div class="stack">${p.s.map(x=>`<span class="tag">${esc(x)}</span>`).join("")}</div></div></article>`).join("");
- g.querySelectorAll(".shots img").forEach(im=>im.onclick=()=>{z.firstChild.src=im.src;z.style.display="grid"});
+
+/* ---------- herói ---------- */
+function orbe(){
+  const cor="#22d3ee";
+  const ticks=Array.from({length:72},(_,k)=>{const a=k*5*Math.PI/180,r1=k%6?140:132;return `<line x1="${150+Math.cos(a)*r1}" y1="${150+Math.sin(a)*r1}" x2="${150+Math.cos(a)*148}" y2="${150+Math.sin(a)*148}" stroke="${cor}" stroke-opacity="${k%6?.22:.6}"/>`}).join("");
+  const sats=[["🏠","var(--ciano)",0],["🛡️","var(--verde)",90],["💼","var(--violeta)",180],["🤖","var(--ambar)",270]]
+    .map(([e,c,g])=>{const a=g*Math.PI/180;return `<span style="--c:${c};left:calc(50% + ${Math.cos(a)*47}% - 23px);top:calc(50% + ${Math.sin(a)*47}% - 23px)">${e}</span>`}).join("");
+  return `<svg class="anel" viewBox="0 0 300 300"><defs><radialGradient id="rg"><stop offset="0" stop-color="${cor}" stop-opacity=".35"/><stop offset=".7" stop-color="#8b5cf6" stop-opacity=".1"/><stop offset="1" stop-color="${cor}" stop-opacity="0"/></radialGradient></defs>
+   <g class="g1">${ticks}</g>
+   <g class="g2"><circle cx="150" cy="150" r="118" fill="none" stroke="#8b5cf6" stroke-opacity=".55" stroke-width="1.5" stroke-dasharray="60 18 8 18"/></g>
+   <circle class="nucleo" cx="150" cy="150" r="96" fill="url(#rg)"/></svg>
+   <div class="radar"></div>
+   <div class="foto"><img src="https://github.com/maiconferreiraa.png?size=400" alt="Foto de Maicon Ferreira"></div>
+   <div class="satelite">${sats}</div>`;
 }
-z.onclick=()=>z.style.display="none";
-if(LINKEDIN){const a=document.getElementById("li");a.href=LINKEDIN;a.hidden=false}
-draw();
+function ecg(){
+  const um='M0 40 H70 L78 40 L84 30 L90 40 H104 L110 8 L118 56 L124 40 H140 L150 34 L160 40 H200';
+  const dois=um.replace(/([MHL])(\d+)/g,(m,c,x)=>c+(Number(x)+200));
+  return `<svg viewBox="0 0 400 62" preserveAspectRatio="none"><defs><linearGradient id="ge" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#10e39a"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+   <path d="${um} ${dois}" fill="none" stroke="url(#ge)" stroke-width="2" filter="url(#glow)" vector-effect="non-scaling-stroke"/></svg>`;
+}
+$("#orbe").innerHTML=orbe(); $("#ecg").innerHTML=ecg();
+
+/* digitando */
+const frases=["automação residencial com Home Assistant","câmeras que enxergam com IA","portaria de condomínio pelo WhatsApp","SaaS com Pix e cobrança automática","robôs que atendem 24 horas"];
+(function digita(i=0,j=0,apaga=false){
+  const el=$("#digita"),f=frases[i];
+  el.textContent="> "+f.slice(0,j);
+  if(!apaga&&j<f.length) return setTimeout(()=>digita(i,j+1),48);
+  if(!apaga) return setTimeout(()=>digita(i,j,true),1800);
+  if(j>0) return setTimeout(()=>digita(i,j-1,true),22);
+  digita((i+1)%frases.length,0,false);
+})();
+
+/* relógio desde que a página abriu */
+const DESDE=Date.now();
+function uptime(){const s=Math.floor((Date.now()-DESDE)/1000),d=Math.floor(s/86400),h=String(Math.floor(s%86400/3600)).padStart(2,"0"),m=String(Math.floor(s%3600/60)).padStart(2,"0"),x=String(s%60).padStart(2,"0");$("#uptime").textContent=(d?d+"d ":"")+`${h}:${m}:${x}`}
+uptime(); setInterval(uptime,1000);
+
+/* ---------- revelar e contar ---------- */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add("vis");
+  e.target.querySelectorAll("[data-conta]").forEach(conta);io.unobserve(e.target)}),{threshold:.15});
+function conta(el){const alvo=+el.dataset.conta,pre=el.dataset.pre||"",suf=el.dataset.suf||"",t0=performance.now();
+  (function q(t){const p=Math.min(1,(t-t0)/1400),v=Math.round(alvo*(1-Math.pow(1-p,3)));el.textContent=pre+v+suf;if(p<1)requestAnimationFrame(q)})(t0)}
+const observar=()=>document.querySelectorAll(".revela:not(.vis)").forEach(el=>io.observe(el));
+
+/* ---------- ao vivo (demonstração) ---------- */
+const EVENTOS=[
+ ["🚧","Portão de entrada aberto","Sentinel · pedido pelo WhatsApp"],
+ ["📦","Entrega detectada na câmera","Câmera IA · moto + mochila de entrega"],
+ ["🧾","Proposta aprovada pelo cliente","Fala Orça · sinal pago no Pix"],
+ ["💈","Novo horário agendado","Barbearia · corte + barba"],
+ ["💬","Direct respondido com o link","Insta Respostas · palavra “QUERO”"],
+ ["💡","Cena “Cinema” ativada","HAT Home · sala de estar"],
+ ["📼","Gravador voltou a gravar","Central HAT · canal 3 normalizado"],
+ ["💳","Mensalidade confirmada","Barbearia · plano Prata"],
+ ["🪖","Motociclista sem capacete","Câmera IA · alerta no Telegram"],
+ ["🌙","Rotina “Boa noite” executada","HAT Home · 14 luzes apagadas"]
+];
+let ev=0;
+function evento(novo=true){
+  const [e,t,s]=EVENTOS[ev++%EVENTOS.length],li=document.createElement("li"),h=new Date();
+  if(novo)li.className="novo";
+  li.innerHTML=`<span class="e">${e}</span><div><b>${esc(t)}</b><small>${esc(s)}</small></div><span class="t mono">${h.toLocaleTimeString("pt-BR")}</span>`;
+  const ol=$("#feed");ol.prepend(li);while(ol.children.length>6)ol.lastElementChild.remove();
+}
+for(let k=0;k<5;k++)evento(false);
+setInterval(()=>{if(!document.hidden)evento()},3400);
+
+function medidor(rot,pct,txt){
+  const r=42,c=2*Math.PI*r*.75,v=Math.max(0,Math.min(100,pct));
+  return `<div class="med"><svg viewBox="0 0 110 100"><defs><linearGradient id="ga" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#10e39a"/></linearGradient></defs>
+   <circle cx="55" cy="55" r="${r}" fill="none" stroke="rgba(255,255,255,.07)" stroke-width="8" stroke-linecap="round" stroke-dasharray="${c} 999" transform="rotate(135 55 55)"/>
+   <circle cx="55" cy="55" r="${r}" fill="none" stroke="url(#ga)" stroke-width="8" stroke-linecap="round" stroke-dasharray="${c*v/100} 999" transform="rotate(135 55 55)" style="transition:stroke-dasharray 1.2s cubic-bezier(.2,.8,.2,1)"/></svg>
+   <div class="v">${txt}</div><small>${rot}</small></div>`;
+}
+let base=[99.8,97,42];
+function meds(){
+  const j=(v,a)=>Math.max(0,Math.min(100,v+(Math.random()-.5)*a));
+  const cam=j(base[0],.3),hd=j(base[1],1.5),cpu=j(base[2],18);
+  $("#meds").innerHTML=medidor("câmeras gravando",cam,cam.toFixed(1)+"%")+medidor("HDs saudáveis",hd,Math.round(hd)+"%")+medidor("CPU da central",cpu,Math.round(cpu)+"%");
+}
+meds(); setInterval(()=>{if(!document.hidden)meds()},2600);
+$("#barras").innerHTML=Array.from({length:30},(_,k)=>{const v=k===11?82:94+Math.random()*6;return `<i style="height:${v}%;animation-delay:${k*35}ms;${k===11?"background:linear-gradient(to top,rgba(251,191,36,.3),#fbbf24)":""}" title="${v.toFixed(1)}%"></i>`}).join("");
+
+/* ---------- projetos ---------- */
+const cats=["Todos",...new Set(P.map(p=>p.c))];let cur="Todos";
+function filtros(){
+  $("#filtros").innerHTML=cats.map(c=>`<button class="${c===cur?"on":""}">${esc(c)}</button>`).join("");
+  [...$("#filtros").children].forEach((b,k)=>b.onclick=()=>{cur=cats[k];filtros();grade()});
+}
+function grade(){
+  const lista=P.map((p,k)=>[p,k]).filter(([p])=>cur==="Todos"||p.c===cur);
+  $("#grade").innerHTML=lista.map(([p,k])=>`<article class="card vidro revela" data-k="${k}" style="--c:${CORES[p.c]}" tabindex="0">
+    <div class="capa">${p.i?`<img loading="lazy" src="img/${p.i[0]}" alt="${esc(p.t)}">${p.i.length>1?`<span class="qt mono">${p.i.length} imagens</span>`:""}`:`<div class="emoji">${p.e}</div>`}</div>
+    <div class="corpo"><span class="cat">${esc(p.c)}</span><h3>${esc(p.t)}</h3><p>${esc(p.sub)}</p>
+    <div class="tags">${p.s.map(x=>`<span class="tag">${esc(x)}</span>`).join("")}</div></div></article>`).join("");
+  document.querySelectorAll(".card").forEach(c=>{
+    c.onclick=()=>abrir(+c.dataset.k);
+    c.onkeydown=e=>{if(e.key==="Enter")abrir(+c.dataset.k)};
+    c.onmousemove=e=>{if(matchMedia("(hover:none)").matches)return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(900px) rotateX(${-y*5}deg) rotateY(${x*6}deg) translateY(-4px)`};
+    c.onmouseleave=()=>c.style.transform="";
+  });
+  observar();
+}
+function abrir(k){
+  const p=P[k],imgs=p.i||[];
+  $("#caixa").innerHTML=`<button class="fechar" aria-label="Fechar">✕</button>
+   ${imgs.length?`<div class="carrossel"><div class="trilho" id="trilho">${imgs.map(s=>`<img src="img/${s}" alt="${esc(p.t)}">`).join("")}</div>
+     ${imgs.length>1?`<button class="seta e" aria-label="Anterior">‹</button><button class="seta d" aria-label="Próxima">›</button><div class="pontos">${imgs.map((_,n)=>`<i class="${n?"":"on"}"></i>`).join("")}</div>`:""}</div>`
+     :`<div class="carrossel" style="aspect-ratio:16/6;display:grid;place-items:center;font-size:72px;--c:${CORES[p.c]}"><span style="filter:drop-shadow(0 0 30px ${CORES[p.c]})">${p.e}</span></div>`}
+   <div class="det"><span class="cat" style="--c:${CORES[p.c]}">${esc(p.c)}</span><h3>${esc(p.t)}</h3><p><b style="color:var(--txt)">${esc(p.sub)}.</b> ${esc(p.d)}</p>
+   ${p.l?`<ul>${p.l.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}
+   ${p.u?`<p><a class="bt" href="${p.u}" target="_blank" rel="noopener">Ver no ar ↗</a></p>`:""}
+   <div class="tags">${p.s.map(x=>`<span class="tag">${esc(x)}</span>`).join("")}</div></div>`;
+  $("#modal").classList.add("aberto");document.body.style.overflow="hidden";
+  $("#caixa .fechar").onclick=fechar;
+  const tr=$("#trilho");
+  if(tr&&imgs.length>1){
+    const ir=d=>tr.scrollBy({left:d*tr.clientWidth,behavior:"smooth"});
+    $("#caixa .seta.e").onclick=()=>ir(-1);$("#caixa .seta.d").onclick=()=>ir(1);
+    tr.onscroll=()=>{const n=Math.round(tr.scrollLeft/tr.clientWidth);document.querySelectorAll(".pontos i").forEach((p,m)=>p.classList.toggle("on",m===n))};
+  }
+}
+function fechar(){$("#modal").classList.remove("aberto");document.body.style.overflow=""}
+$("#modal").onclick=e=>{if(e.target.id==="modal")fechar()};
+addEventListener("keydown",e=>{if(e.key==="Escape")fechar()});
+filtros();grade();
+
+/* stack */
+$("#stack").innerHTML=["Python","JavaScript","TypeScript","React","Flutter","Node.js","Flask","aiohttp","Cloudflare Pages","Workers","D1","Firebase","SQLite","Docker","Home Assistant","MQTT","Zigbee2MQTT","Matter","YOLO11","OpenCV","WhatsApp API","Instagram API","Telegram Bot","Pix · Mercado Pago · InfinitePay","Relés IP","Intelbras · Hikvision"].map(x=>`<span>${esc(x)}</span>`).join("");
+
+/* topo, ano, linkedin */
+addEventListener("scroll",()=>$("#topo").classList.toggle("solido",scrollY>20),{passive:true});
+$("#ano").textContent=new Date().getFullYear();
+if(LINKEDIN){const a=$("#li");a.href=LINKEDIN;a.hidden=false}
+observar();
+
+/* partículas */
+(function(){
+  if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;
+  const cv=$("#particulas"),ctx=cv.getContext("2d");let W,H,pts;
+  const tam=()=>{W=cv.width=innerWidth*devicePixelRatio;H=cv.height=innerHeight*devicePixelRatio;cv.style.width=innerWidth+"px";cv.style.height=innerHeight+"px"};
+  tam();addEventListener("resize",tam);
+  pts=Array.from({length:innerWidth<600?28:56},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.25,vy:(Math.random()-.5)*.25,r:Math.random()*1.6+.4}));
+  (function q(){
+    if(!document.hidden){ctx.clearRect(0,0,W,H);
+      for(const p of pts){p.x=(p.x+p.vx+W)%W;p.y=(p.y+p.vy+H)%H;ctx.beginPath();ctx.arc(p.x,p.y,p.r*devicePixelRatio,0,7);ctx.fillStyle="rgba(148,200,255,.5)";ctx.fill()}
+      for(let a=0;a<pts.length;a++)for(let b=a+1;b<pts.length;b++){const dx=pts[a].x-pts[b].x,dy=pts[a].y-pts[b].y,d=Math.hypot(dx,dy),lim=120*devicePixelRatio;
+        if(d<lim){ctx.strokeStyle=`rgba(34,211,238,${(1-d/lim)*.18})`;ctx.lineWidth=devicePixelRatio*.6;ctx.beginPath();ctx.moveTo(pts[a].x,pts[a].y);ctx.lineTo(pts[b].x,pts[b].y);ctx.stroke()}}}
+    requestAnimationFrame(q);
+  })();
+})();
 </script>
 </body>
 </html>

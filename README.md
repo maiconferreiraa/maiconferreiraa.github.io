@@ -15,10 +15,9 @@ Desenvolvo automação residencial e predial, segurança eletrônica com IA e si
 
 | Área | Projetos |
 |---|---|
-| 🏠 Automação e segurança | [Sentinel — portaria de condomínio](#sentinel--controle-de-portão-de-condomínio) · [Central de Segurança HAT](#central-de-segurança-hat) · [HAT Home](#hat-home--central-de-automação-com-marca-própria) · [Câmera com IA](#câmera-com-ia--detecção-de-entregas) · [Fechadura inteligente](#fechadura-inteligente-via-telegram) · [Projetos de automação residencial](#projetos-de-automação-residencial-hat) |
+| 🏠 Automação e segurança | [Sentinel — portaria de condomínio](#sentinel--controle-de-portão-de-condomínio) · [Central de Segurança HAT](#central-de-segurança-hat) · [HAT Home](#hat-home--central-de-automação-com-marca-própria) · [Câmera com IA](#câmera-com-ia--detecção-de-entregas) · [Projetos de automação residencial](#projetos-de-automação-residencial-hat) |
 | 💼 SaaS e sistemas de gestão | [Fala Orça](#fala-orça--proposta-comercial-por-voz) · [Sistema para barbearia](#sistema-de-agenda-e-assinaturas-para-barbearia) · [Sistema para clínica de psicologia](#sistema-para-clínica-de-psicologia) · [Ajudante Integrador](#ajudante-integrador) |
-| 🤖 Robôs e automação de marketing | [Respostas automáticas no Instagram](#respostas-automáticas-no-instagram) · [Robôs de ofertas (afiliados)](#robôs-de-ofertas-para-grupos-de-afiliados) |
-| 📚 Outros | [Curso de violino](#curso-de-violino-online) · [Apps para comunidade](#apps-para-comunidade-e-pequenos-negócios) · [Design e maker](#design-e-projetos-maker) |
+| 🤖 Robôs e automação de marketing | [Respostas automáticas no Instagram](#respostas-automáticas-no-instagram) |
 
 **Tecnologias:** Python · JavaScript/TypeScript · React · Flutter · Node.js · Flask/aiohttp · Cloudflare (Pages, Workers, D1) · Firebase · SQLite · Docker · Home Assistant · MQTT/Zigbee/Matter · YOLO (visão computacional) · WhatsApp/Instagram/Telegram APIs · Mercado Pago/InfinitePay
 
@@ -108,14 +107,6 @@ Monitoramento de câmera de segurança com **visão computacional**: detecta pes
 
 ---
 
-### Fechadura inteligente via Telegram
-
-Bot que libera **abertura remota de porta** dentro de janelas de validade (data/hora de início e fim) — ideal para hóspedes, prestadores e aluguel por temporada. Aciona de verdade um controlador de acesso Intelbras pela API local.
-
-**Stack:** Python · Telegram Bot API · Intelbras (CGI)
-
----
-
 ### Projetos de automação residencial (HAT)
 
 | | | |
@@ -201,47 +192,6 @@ SaaS para integradores de automação: lança os dispositivos de cada cômodo um
 Quando alguém comenta uma palavra-chave num post, o robô **responde no Direct com o link** certo, dá boas-vindas a novos seguidores e registra o histórico. Duas versões: em nuvem (mensalidade) e **instalável** para Windows/Mac/Linux, vendida na Kiwify com ativação online.
 
 **Stack:** Node.js · API oficial do Instagram · Cloudflare D1 · SQLite
-
----
-
-### Robôs de ofertas para grupos de afiliados
-
-| | |
-|---|---|
-| <img src="img/afiliados/cena.jpg" width="260"> | <img src="img/afiliados/achado.jpg" width="260"> |
-
-Ferramenta que monta posts de produtos do **Mercado Livre e Shopee** com marca d'água, resumo por IA e alerta de preço, agenda os envios e encaminha automaticamente para grupos de ofertas no WhatsApp. Também gera as artes de divulgação dos grupos.
-
-**Stack:** Node.js · WhatsApp Web · IA (Gemini) · geração de imagens
-
----
-
-## 📚 Outros
-
-### Curso de violino online
-
-| | |
-|---|---|
-| <img src="img/violino/partes.jpg" width="260"> | <img src="img/violino/postura.jpg" width="260"> |
-
-Curso em três níveis (básico, intermediário, avançado) com e-books, página de vendas, chamada online dos alunos e carteirinha gerada automaticamente. Vendido pela Kiwify.
-
-### Apps para comunidade e pequenos negócios
-
-- **Cartão de ponto** — registro de entrada/pausa/saída com relatórios CSV/PDF
-- **Louvores para o culto** — catálogo de músicas pesquisável para celular
-- **Contador e chamada de membros** — presença e contagem para igreja
-- **Sistema de limpeza** — gestão de serviços para empresa de limpeza
-- **Gerador de orçamentos e ordens de serviço** para assistência técnica
-- **App Flutter de casa inteligente** com planta interativa
-
-### Design e projetos maker
-
-| | |
-|---|---|
-| <img src="img/uniforme/uniforme.jpg" width="320"> | <img src="img/viveiro/montado.jpg" width="320"> |
-
-Uniforme da HAT (modelos gerados por script e arquivos para gráfica) e projeto 3D de um viveiro com lista de materiais.
 
 ---
 
