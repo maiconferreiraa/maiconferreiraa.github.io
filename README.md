@@ -17,9 +17,8 @@ Desenvolvo automação residencial e predial, segurança eletrônica com IA e si
 |---|---|
 | 🏠 Automação e segurança | [Sentinel — portaria de condomínio](#sentinel--controle-de-portão-de-condomínio) · [Central de Segurança HAT](#central-de-segurança-hat) · [HAT Home](#hat-home--central-de-automação-com-marca-própria) · [Câmera com IA](#câmera-com-ia--detecção-de-entregas) · [Projetos de automação residencial](#projetos-de-automação-residencial-hat) |
 | 💼 SaaS e sistemas de gestão | [Fala Orça](#fala-orça--proposta-comercial-por-voz) · [Sistema para barbearia](#sistema-de-agenda-e-assinaturas-para-barbearia) · [Sistema para clínica de psicologia](#sistema-para-clínica-de-psicologia) · [Ajudante Integrador](#ajudante-integrador) |
-| 🤖 Robôs e automação de marketing | [Respostas automáticas no Instagram](#respostas-automáticas-no-instagram) |
 
-**Tecnologias:** Python · JavaScript/TypeScript · React · Flutter · Node.js · Flask/aiohttp · Cloudflare (Pages, Workers, D1) · Firebase · SQLite · Docker · Home Assistant · MQTT/Zigbee/Matter · YOLO (visão computacional) · WhatsApp/Instagram/Telegram APIs · Mercado Pago/InfinitePay
+**Tecnologias:** Python · JavaScript/TypeScript · React · Flutter · Node.js · Flask/aiohttp · Cloudflare (Pages, Workers, D1) · Firebase · SQLite · Docker · Home Assistant · MQTT/Zigbee/Matter · YOLO (visão computacional) · WhatsApp/Telegram APIs · Mercado Pago/InfinitePay
 
 ---
 
@@ -178,20 +177,6 @@ Sistema completo para consultório: agenda, pacientes, **prontuário e evoluçã
 SaaS para integradores de automação: lança os dispositivos de cada cômodo uma vez e o sistema entrega **memorial descritivo, roteiro técnico, lista de compras e orçamento em PDF** com a marca do integrador.
 
 **Stack:** Python · Flask · Cloudflare · geração de PDF
-
----
-
-## 🤖 Robôs e automação de marketing
-
-### Respostas automáticas no Instagram
-
-| | | |
-|---|---|---|
-| <img src="img/insta-respostas/03_inicio.jpg"> | <img src="img/insta-respostas/05_lista_crop.jpg"> | <img src="img/insta-respostas/07_historico.jpg"> |
-
-Quando alguém comenta uma palavra-chave num post, o robô **responde no Direct com o link** certo, dá boas-vindas a novos seguidores e registra o histórico. Duas versões: em nuvem (mensalidade) e **instalável** para Windows/Mac/Linux, vendida na Kiwify com ativação online.
-
-**Stack:** Node.js · API oficial do Instagram · Cloudflare D1 · SQLite
 
 ---
 

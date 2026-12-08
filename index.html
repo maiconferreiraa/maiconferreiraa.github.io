@@ -261,8 +261,8 @@ footer{color:var(--suave);font-size:13px;text-align:center;padding:10px 0 40px}
  </section>
 
  <div class="kpis">
-  <div class="kpi vidro revela"><span class="rotulo">Projetos</span><div class="n" data-conta="10" id="nproj">0</div><small>nesta vitrine</small></div>
-  <div class="kpi vidro revela"><span class="rotulo">Produtos próprios</span><div class="n" data-conta="5">0</div><small>SaaS e plataformas</small></div>
+  <div class="kpi vidro revela"><span class="rotulo">Projetos</span><div class="n" data-conta="9" id="nproj">0</div><small>nesta vitrine</small></div>
+  <div class="kpi vidro revela"><span class="rotulo">Produtos próprios</span><div class="n" data-conta="4">0</div><small>SaaS e plataformas</small></div>
   <div class="kpi vidro revela"><span class="rotulo">Tecnologias</span><div class="n" data-conta="20" data-suf="+">0</div><small>do relé à nuvem</small></div>
   <div class="kpi vidro revela"><span class="rotulo">Frentes</span><div class="n" data-conta="4">0</div><small>automação, segurança, SaaS e robôs</small></div>
  </div>
@@ -273,7 +273,7 @@ footer{color:var(--suave);font-size:13px;text-align:center;padding:10px 0 40px}
    <div class="pilar vidro revela" style="--c:var(--ciano)"><div class="ic">🏠</div><h3>Automação residencial</h3><p>Cenas de iluminação, cortinas, clima, sensores, Zigbee e Matter, com app próprio da marca HAT.</p></div>
    <div class="pilar vidro revela" style="--c:var(--verde)"><div class="ic">🛡️</div><h3>Segurança com IA</h3><p>Câmeras que reconhecem entregas e capacetes, monitoramento central de CFTV e portaria pelo WhatsApp.</p></div>
    <div class="pilar vidro revela" style="--c:var(--violeta)"><div class="ic">💼</div><h3>Sistemas SaaS</h3><p>Agenda, assinaturas, propostas por voz e gestão de clínicas, com Pix e cobrança automática.</p></div>
-   <div class="pilar vidro revela" style="--c:var(--ambar)"><div class="ic">🤖</div><h3>Robôs de atendimento</h3><p>Atendimento automático no Instagram e no WhatsApp, trabalhando 24 horas por dia.</p></div>
+   <div class="pilar vidro revela" style="--c:var(--ambar)"><div class="ic">🔌</div><h3>Hardware e IoT</h3><p>Relés de rede, controladores de acesso, gravadores e sensores integrados do quadro elétrico à nuvem.</p></div>
   </div>
  </section>
 
@@ -324,7 +324,7 @@ footer{color:var(--suave);font-size:13px;text-align:center;padding:10px 0 40px}
 const LINKEDIN = ""; // colocar a URL do perfil do LinkedIn aqui
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const CORES = {"Automação e segurança":"var(--verde)","SaaS e gestão":"var(--violeta)","Robôs e marketing":"var(--ambar)"};
+const CORES = {"Automação e segurança":"var(--verde)","SaaS e gestão":"var(--violeta)"};
 
 const P = [
  {c:"SaaS e gestão",t:"Fala Orça",sub:"Proposta comercial por voz",i:["fala-orca/home-1280.jpg","fala-orca/criar-1280.jpg","fala-orca/p-1280.jpg","fala-orca/aprovado.jpg"],
@@ -355,9 +355,6 @@ const P = [
   d:"Agenda, pacientes, prontuário e evolução, documentos, anexos e financeiro com relatório para o contador. Versão desktop com instalador Windows.",
   l:["Lembretes automáticos e resumo diário","Planilhas no Google Drive","Nomes de pacientes borrados nas imagens"],
   s:["Python","Flask","SQLite","Windows"]},
- {c:"Robôs e marketing",t:"Respostas no Instagram",sub:"Direct automático por palavra-chave",i:["insta-respostas/03_inicio.jpg","insta-respostas/05_lista_crop.jpg","insta-respostas/07_historico.jpg"],
-  d:"Comentou a palavra-chave, recebe o link no Direct. Boas-vindas a novos seguidores e histórico. Versão em nuvem e versão instalável vendida na Kiwify.",
-  s:["Node.js","API do Instagram","D1","SQLite"]},
  {c:"Automação e segurança",t:"Automação residencial",sub:"Projetos HAT em casas de clientes",i:["homeautotech/hero-sala.jpg","homeautotech/projeto-adega.jpg","homeautotech/projeto-cozinha.jpg","homeautotech/projeto-alerta-tablet.jpg","homeautotech/sala-tablet.jpg"],
   d:"Iluminação por cenas, cortinas, sensores, alertas em tablet e ambientes integrados. Site institucional e dashboards personalizados no Home Assistant.",
   u:"https://www.homeautotech.com.br/",s:["Home Assistant","Iluminação","Sensores"]},
@@ -370,7 +367,7 @@ const P = [
 function orbe(){
   const cor="#22d3ee";
   const ticks=Array.from({length:72},(_,k)=>{const a=k*5*Math.PI/180,r1=k%6?140:132;return `<line x1="${150+Math.cos(a)*r1}" y1="${150+Math.sin(a)*r1}" x2="${150+Math.cos(a)*148}" y2="${150+Math.sin(a)*148}" stroke="${cor}" stroke-opacity="${k%6?.22:.6}"/>`}).join("");
-  const sats=[["🏠","var(--ciano)",0],["🛡️","var(--verde)",90],["💼","var(--violeta)",180],["🤖","var(--ambar)",270]]
+  const sats=[["🏠","var(--ciano)",0],["🛡️","var(--verde)",90],["💼","var(--violeta)",180],["🔌","var(--ambar)",270]]
     .map(([e,c,g])=>{const a=g*Math.PI/180;return `<span style="--c:${c};left:calc(50% + ${Math.cos(a)*47}% - 23px);top:calc(50% + ${Math.sin(a)*47}% - 23px)">${e}</span>`}).join("");
   return `<svg class="anel" viewBox="0 0 300 300"><defs><radialGradient id="rg"><stop offset="0" stop-color="${cor}" stop-opacity=".35"/><stop offset=".7" stop-color="#8b5cf6" stop-opacity=".1"/><stop offset="1" stop-color="${cor}" stop-opacity="0"/></radialGradient></defs>
    <g class="g1">${ticks}</g>
@@ -389,7 +386,7 @@ function ecg(){
 $("#orbe").innerHTML=orbe(); $("#ecg").innerHTML=ecg();
 
 /* digitando */
-const frases=["automação residencial com Home Assistant","câmeras que enxergam com IA","portaria de condomínio pelo WhatsApp","SaaS com Pix e cobrança automática","robôs que atendem 24 horas"];
+const frases=["automação residencial com Home Assistant","câmeras que enxergam com IA","portaria de condomínio pelo WhatsApp","SaaS com Pix e cobrança automática","hardware integrado à nuvem"];
 (function digita(i=0,j=0,apaga=false){
   const el=$("#digita"),f=frases[i];
   el.textContent="> "+f.slice(0,j);
@@ -417,7 +414,6 @@ const EVENTOS=[
  ["📦","Entrega detectada na câmera","Câmera IA · moto + mochila de entrega"],
  ["🧾","Proposta aprovada pelo cliente","Fala Orça · sinal pago no Pix"],
  ["💈","Novo horário agendado","Barbearia · corte + barba"],
- ["💬","Direct respondido com o link","Insta Respostas · palavra “QUERO”"],
  ["💡","Cena “Cinema” ativada","HAT Home · sala de estar"],
  ["📼","Gravador voltou a gravar","Central HAT · canal 3 normalizado"],
  ["💳","Mensalidade confirmada","Barbearia · plano Prata"],
@@ -495,7 +491,7 @@ addEventListener("keydown",e=>{if(e.key==="Escape")fechar()});
 filtros();grade();
 
 /* stack */
-$("#stack").innerHTML=["Python","JavaScript","TypeScript","React","Flutter","Node.js","Flask","aiohttp","Cloudflare Pages","Workers","D1","Firebase","SQLite","Docker","Home Assistant","MQTT","Zigbee2MQTT","Matter","YOLO11","OpenCV","WhatsApp API","Instagram API","Telegram Bot","Pix · Mercado Pago · InfinitePay","Relés IP","Intelbras · Hikvision"].map(x=>`<span>${esc(x)}</span>`).join("");
+$("#stack").innerHTML=["Python","JavaScript","TypeScript","React","Flutter","Node.js","Flask","aiohttp","Cloudflare Pages","Workers","D1","Firebase","SQLite","Docker","Home Assistant","MQTT","Zigbee2MQTT","Matter","YOLO11","OpenCV","WhatsApp API","Telegram Bot","Pix · Mercado Pago · InfinitePay","Relés IP","Intelbras · Hikvision"].map(x=>`<span>${esc(x)}</span>`).join("");
 
 /* topo, ano, linkedin */
 addEventListener("scroll",()=>$("#topo").classList.toggle("solido",scrollY>20),{passive:true});
