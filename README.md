@@ -1,6 +1,6 @@
 # Maicon Ferreira — Portfólio
 
-**Engenheiro de Controle e Automação · Fundador da [Home Automation Technology (HAT)](https://www.homeautotech.com.br/)** — Lagoa Santa/MG
+**Analista de Testes Sênior (VMI Security) · Engenheiro de Controle e Automação · Fundador da [Home Automation Technology (HAT)](https://www.homeautotech.com.br/)** — Lagoa Santa/MG
 
 Desenvolvo automação residencial e predial, segurança eletrônica com IA e sistemas web/SaaS sob medida para pequenas empresas. Cuido do projeto inteiro: levantamento com o cliente, hardware, software, nuvem, pagamentos e suporte.
 
@@ -183,5 +183,5 @@ SaaS para integradores de automação: lança os dispositivos de cada cômodo um
 ## Contato
 
 - 🌐 [homeautotech.com.br](https://www.homeautotech.com.br/)
-- 💼 LinkedIn: *(adicionar link)*
+- 💼 [LinkedIn](https://www.linkedin.com/in/maicon-junio-b2076161/)
 - 🐙 GitHub: [@maiconferreiraa](https://github.com/maiconferreiraa)
